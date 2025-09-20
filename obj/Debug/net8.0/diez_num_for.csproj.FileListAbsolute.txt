@@ -1,0 +1,14 @@
+/home/luis/Documentos/CSharp/diez_num_for/obj/Debug/net8.0/diez_num_for.GeneratedMSBuildEditorConfig.editorconfig
+/home/luis/Documentos/CSharp/diez_num_for/obj/Debug/net8.0/diez_num_for.AssemblyInfoInputs.cache
+/home/luis/Documentos/CSharp/diez_num_for/obj/Debug/net8.0/diez_num_for.AssemblyInfo.cs
+/home/luis/Documentos/CSharp/diez_num_for/obj/Debug/net8.0/diez_num_for.csproj.CoreCompileInputs.cache
+/home/luis/Documentos/CSharp/diez_num_for/bin/Debug/net8.0/diez_num_for
+/home/luis/Documentos/CSharp/diez_num_for/bin/Debug/net8.0/diez_num_for.deps.json
+/home/luis/Documentos/CSharp/diez_num_for/bin/Debug/net8.0/diez_num_for.runtimeconfig.json
+/home/luis/Documentos/CSharp/diez_num_for/bin/Debug/net8.0/diez_num_for.dll
+/home/luis/Documentos/CSharp/diez_num_for/bin/Debug/net8.0/diez_num_for.pdb
+/home/luis/Documentos/CSharp/diez_num_for/obj/Debug/net8.0/diez_num_for.dll
+/home/luis/Documentos/CSharp/diez_num_for/obj/Debug/net8.0/refint/diez_num_for.dll
+/home/luis/Documentos/CSharp/diez_num_for/obj/Debug/net8.0/diez_num_for.pdb
+/home/luis/Documentos/CSharp/diez_num_for/obj/Debug/net8.0/diez_num_for.genruntimeconfig.cache
+/home/luis/Documentos/CSharp/diez_num_for/obj/Debug/net8.0/ref/diez_num_for.dll

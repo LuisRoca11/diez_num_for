@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "diez_num_for", "diez_num_for.csproj", "{A5E1E34A-EBD2-08C5-6290-53CFC82F01FD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A5E1E34A-EBD2-08C5-6290-53CFC82F01FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5E1E34A-EBD2-08C5-6290-53CFC82F01FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5E1E34A-EBD2-08C5-6290-53CFC82F01FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5E1E34A-EBD2-08C5-6290-53CFC82F01FD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0E3A9646-39BD-4506-8C38-A9442D191C01}
+	EndGlobalSection
+EndGlobal
